@@ -1,0 +1,8 @@
+openai
+langchain
+chromadb
+python-dotenv
+streamlit
+pyttsx3
+speechrecognition
+Pillow
